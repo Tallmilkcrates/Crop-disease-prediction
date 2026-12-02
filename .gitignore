@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+.DS_Store
+data/PlantVillage/*
+!data/PlantVillage/.gitkeep
+models/*.pth
